@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MCP specific
+.cline/
+cline_mcp_settings.json
+
+# IDEs
+.vscode/
+.idea/
+.cursor/
